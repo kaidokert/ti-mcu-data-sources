@@ -12,3 +12,4 @@ MSPM0 SVD files.
 | MSPM0L122X_L222X (L122X, L222X)        | 1.1.1   |
 | MSPS003FX                              | 1.1.1   |
 | MSPM0H321X                             | 1.0.0   |
+| MSPM33C321A                            | 1.0.0   |
